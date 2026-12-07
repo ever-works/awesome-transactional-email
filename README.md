@@ -5,7 +5,7 @@ A curated directory of transactional email APIs, SMTP relays, self-hosted mail s
 ## 📑 Table of Contents
 
 - [Deliverability & Testing (36)](#deliverability--testing)
-- [Email APIs (34)](#email-apis)
+- [Email APIs (35)](#email-apis)
 - [Email Templates & Builders (2)](#email-templates--builders)
 - [Inbound Email Parsing (6)](#inbound-email-parsing)
 - [Self Hosted Mail Servers (36)](#self-hosted-mail-servers)
@@ -59,6 +59,7 @@ A curated directory of transactional email APIs, SMTP relays, self-hosted mail s
 - [Brevo](https://www.brevo.com/) - All-in-one marketing and transactional email platform. Offers email API, SMTP relay, automation, and CRM tools. Includes a free plan with daily sending limits. ([Read more](/details/brevo.md)) `API` `Freemium` `Marketing Automation` `CRM`
 - [Buttondown](https://buttondown.email/) - Buttondown is a newsletter service offering up to 100 subscribers free. ([Read more](/details/buttondown.md)) `Free Plan` `Newsletter`
 - [Cloudflare Email Forwarding](https://www.cloudflare.com/) - Cloudflare Email Forwarding is a free email forwarding service that allows users to create custom email addresses on their domain and forward them to existing email inboxes. It includes spam filtering and is available with Cloudflare's free DNS plan. ([Read more](/details/cloudflare-email-forwarding.md)) `Free Plan` `API`
+- [Elma](https://elma.sh/) - Hosted email API for transactional sends, marketing campaigns and automation workflows on one contact graph, with deliverability monitoring, custom sending domains and open/click tracking. Free plan of 1,000 emails a month; paid plans from $5/month. ([Read more](/details/elma.md)) `API` `Transactional` `Freemium` `Free Plan` `Marketing Automation`
 - [EmailJS](https://www.emailjs.com/) - EmailJS is an email client that lets you send emails right from the client without exposing your credentials. The free tier includes 200 monthly requests, 2 email templates, requests up to 50Kb, and limited contacts history. ([Read more](/details/emailjs.md)) `Free Plan` `API` `Client Side`
 - [EmailLabs.io](https://emaillabs.io/) - EmailLabs.io lets you send up to 9,000 emails for free every month, up to 300 emails daily. ([Read more](/details/emaillabs-io.md)) `Free Plan` `Transactional` `API`
 - [EmailOctopus](https://emailoctopus.com/) - EmailOctopus offers up to 2,500 subscribers and 10,000 emails per month free. ([Read more](/details/emailoctopus.md)) `Free Plan` `Newsletter`
